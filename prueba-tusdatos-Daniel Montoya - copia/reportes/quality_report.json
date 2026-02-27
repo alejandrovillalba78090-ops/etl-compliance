@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "expected_sources": [
+    "OFAC",
+    "UN",
+    "EU",
+    "FCPA",
+    "PACO_DISC",
+    "PACO_PENAL",
+    "WORLD_BANK"
+  ],
+  "rules": [
+    {
+      "rule_id": "R001",
+      "passed": true,
+      "severity": "ERROR",
+      "message": "fuente no puede ser NULL/vacía",
+      "sample_rows": []
+    },
+    {
+      "rule_id": "R002",
+      "passed": true,
+      "severity": "ERROR",
+      "message": "source_uid no puede ser NULL/vacío (rompe idempotencia)",
+      "sample_rows": []
+    },
+    {
+      "rule_id": "R003",
+      "passed": true,
+      "severity": "ERROR",
+      "message": "ninguna fuente esperada debe quedar con 0 registros activos",
+      "sample_rows": []
+    },
+    {
+      "rule_id": "R004",
+      "passed": true,
+      "severity": "ERROR",
+      "message": "aliases_json debe ser JSON válido y de tipo lista (ej: [])",
+      "sample_rows": []
+    },
+    {
+      "rule_id": "R005",
+      "passed": true,
+      "severity": "ERROR",
+      "message": "fecha_sancion no puede ser futura (hoy UTC=2026-02-27)",
+      "sample_rows": []
+    },
+    {
+      "rule_id": "R006",
+      "passed": true,
+      "severity": "ERROR",
+      "message": "hash_contenido debe ser estable/unico por (fuente, source_uid) (si cambia, debe ser 1 fila actual por key)",
+      "sample_rows": []
+    },
+    {
+      "rule_id": "R007",
+      "passed": true,
+      "severity": "ERROR",
+      "message": "id_registro debe ser único (UUIDv5 colisionado o source_uid vacío)",
+      "sample_rows": []
+    },
+    {
+      "rule_id": "R101",
+      "passed": true,
+      "severity": "ERROR",
+      "message": "toda alerta debe referenciar id_tercero e id_registro existentes",
+      "sample_rows": []
+    }
+  ],
+  "summary": {
+    "total_rules": 8,
+    "failed_rules": [],
+    "warn_rules": []
+  },
+  "generated_at_utc": "2026-02-27T04:42:39+00:00"
+}

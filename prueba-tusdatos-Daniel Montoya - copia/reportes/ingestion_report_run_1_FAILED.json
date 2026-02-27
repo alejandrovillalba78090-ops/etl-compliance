@@ -1,0 +1,323 @@
+{
+  "run_id": 1,
+  "env": "local",
+  "started_at": "2026-02-26T20:32:04+00:00",
+  "finished_at": "2026-02-26T20:33:17+00:00",
+  "sources": [
+    "OFAC",
+    "UN",
+    "EU",
+    "FCPA",
+    "PACO_DISC"
+  ],
+  "counts": {
+    "ofac_parsed": 18708,
+    "ofac_canonical": 18708,
+    "ofac_changes": {
+      "new": 18708,
+      "modified": 0,
+      "unchanged": 0,
+      "deleted": 0
+    },
+    "un_parsed": 1003,
+    "un_canonical": 1003,
+    "un_changes": {
+      "new": 1003,
+      "modified": 0,
+      "unchanged": 0,
+      "deleted": 0
+    },
+    "eu_parsed": 5860,
+    "eu_canonical": 5860,
+    "eu_changes": {
+      "new": 5860,
+      "modified": 0,
+      "unchanged": 0,
+      "deleted": 0
+    },
+    "fcpa_parsed": 1000,
+    "fcpa_canonical": 1000,
+    "fcpa_changes": {
+      "new": 1000,
+      "modified": 0,
+      "unchanged": 0,
+      "deleted": 0
+    },
+    "paco_disc_meta": "total_rows"
+  },
+  "errors": [
+    {
+      "error": "'str' object has no attribute 'get'"
+    }
+  ],
+  "stage_times_sec": {
+    "download_ofac_sdn_sec": 11.0886,
+    "parse_ofac_sdn_sec": 2.1797,
+    "normalize_ofac_sec": 0.3505,
+    "load_and_changes_ofac_sec": 0.2876,
+    "download_un_sec": 5.6513,
+    "parse_un_sec": 0.0709,
+    "normalize_un_sec": 0.0547,
+    "load_and_changes_un_sec": 0.0427,
+    "download_eu_sec": 33.5353,
+    "parse_eu_sec": 1.24,
+    "normalize_eu_sec": 0.2048,
+    "load_and_changes_eu_sec": 0.1465,
+    "download_fcpa_sec": 11.208,
+    "parse_fcpa_sec": 0.0103,
+    "normalize_fcpa_sec": 0.0221,
+    "load_and_changes_fcpa_sec": 0.0334,
+    "download_paco_disc_sec": 6.1451,
+    "parse_paco_disc_sec": 0.4988
+  },
+  "db_snapshot": {
+    "sanctions_columns": [
+      {
+        "cid": 0,
+        "name": "fuente",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "source_uid",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "id_registro",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "tipo_sujeto",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "nombres",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "apellidos",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 6,
+        "name": "aliases_json",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "fecha_nacimiento",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "nacionalidad_json",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "numero_documento",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "tipo_sancion",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "fecha_sancion",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 12,
+        "name": "fecha_vencimiento",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 13,
+        "name": "activo",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 14,
+        "name": "fecha_ingesta",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 15,
+        "name": "hash_contenido",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 16,
+        "name": "last_seen_run_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 17,
+        "name": "updated_at",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "sanctions_first_5": [
+      {
+        "fuente": "FCPA",
+        "source_uid": "18529eb1-d86e-5b5c-93df-b4ef32236b6f",
+        "id_registro": "87187319-35ab-53de-a84d-631a9e3239b2",
+        "tipo_sujeto": "PERSONA_JURIDICA",
+        "nombres": "FCPA",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[]",
+        "numero_documento": null,
+        "tipo_sancion": "FCPA_ENFORCEMENT",
+        "fecha_sancion": null,
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:33:10+00:00",
+        "hash_contenido": "b1359329e6e3e8edfdb42bda697a27dce596f4fcfe5f7d5747521608a1517c83",
+        "last_seen_run_id": 1,
+        "updated_at": "2026-02-26T20:33:10+00:00"
+      },
+      {
+        "fuente": "FCPA",
+        "source_uid": "9bcda6ea-0638-59bb-9bc2-39bbae47f184",
+        "id_registro": "3aa7ce12-2555-585e-8b0b-b20d768a5dd1",
+        "tipo_sujeto": "PERSONA_JURIDICA",
+        "nombres": "FCPA",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[]",
+        "numero_documento": null,
+        "tipo_sancion": "FCPA_ENFORCEMENT",
+        "fecha_sancion": null,
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:33:10+00:00",
+        "hash_contenido": "cd56383e507ee0b7689ede1a76b29c9eb21b2c304b46441bf73a7ee8b1fc09b7",
+        "last_seen_run_id": 1,
+        "updated_at": "2026-02-26T20:33:10+00:00"
+      },
+      {
+        "fuente": "FCPA",
+        "source_uid": "7c669a8d-c60c-5224-8292-7eb46cc146a6",
+        "id_registro": "105beaab-41db-53c2-b141-872963f5ace6",
+        "tipo_sujeto": "PERSONA_JURIDICA",
+        "nombres": "FCPA",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[]",
+        "numero_documento": null,
+        "tipo_sancion": "FCPA_ENFORCEMENT",
+        "fecha_sancion": null,
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:33:10+00:00",
+        "hash_contenido": "5a7508e09aa57a5c85299ba24fe336e9e4c23bfdbf863ef03a781ab202f4e533",
+        "last_seen_run_id": 1,
+        "updated_at": "2026-02-26T20:33:10+00:00"
+      },
+      {
+        "fuente": "FCPA",
+        "source_uid": "f06346b0-09f5-5199-b435-e367007eaa9a",
+        "id_registro": "4baab3da-07e8-53e6-96e5-671386ee4d63",
+        "tipo_sujeto": "PERSONA_JURIDICA",
+        "nombres": "FCPA",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[]",
+        "numero_documento": null,
+        "tipo_sancion": "FCPA_ENFORCEMENT",
+        "fecha_sancion": null,
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:33:10+00:00",
+        "hash_contenido": "0c386c4936735924a872cd009c448054846e718edddf5b41506b16ff04e33790",
+        "last_seen_run_id": 1,
+        "updated_at": "2026-02-26T20:33:10+00:00"
+      },
+      {
+        "fuente": "FCPA",
+        "source_uid": "70b2d470-a458-53d0-ba9d-955f6dc81bbc",
+        "id_registro": "15d79b0d-a780-58ec-89e4-33f3ff5af171",
+        "tipo_sujeto": "PERSONA_JURIDICA",
+        "nombres": "FCPA",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[]",
+        "numero_documento": null,
+        "tipo_sancion": "FCPA_ENFORCEMENT",
+        "fecha_sancion": null,
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:33:10+00:00",
+        "hash_contenido": "143a7dc5efee2d0ce044a08301e18dd14ad6b18bc69b958f7d22fce53c72351c",
+        "last_seen_run_id": 1,
+        "updated_at": "2026-02-26T20:33:10+00:00"
+      }
+    ]
+  }
+}

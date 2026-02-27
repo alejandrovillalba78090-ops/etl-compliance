@@ -1,0 +1,372 @@
+{
+  "run_id": 2,
+  "env": "local",
+  "started_at": "2026-02-26T20:48:09+00:00",
+  "finished_at": "2026-02-26T20:49:20+00:00",
+  "sources": [
+    "OFAC",
+    "UN",
+    "EU",
+    "FCPA",
+    "PACO_DISC",
+    "PACO_PENAL",
+    "WORLD_BANK"
+  ],
+  "counts": {
+    "ofac_parsed": 18708,
+    "ofac_canonical": 18708,
+    "ofac_changes": {
+      "new": 0,
+      "modified": 0,
+      "unchanged": 18708,
+      "deleted": 0
+    },
+    "un_parsed": 1003,
+    "un_canonical": 1003,
+    "un_changes": {
+      "new": 0,
+      "modified": 0,
+      "unchanged": 1003,
+      "deleted": 0
+    },
+    "eu_parsed": 5860,
+    "eu_canonical": 5860,
+    "eu_changes": {
+      "new": 0,
+      "modified": 22,
+      "unchanged": 5838,
+      "deleted": 0
+    },
+    "fcpa_parsed": 1000,
+    "fcpa_canonical": 1000,
+    "fcpa_changes": {
+      "new": 4,
+      "modified": 0,
+      "unchanged": 996,
+      "deleted": 6
+    },
+    "paco_disc_meta": {
+      "files": [
+        {
+          "name": "data_4f053991-40da-456e-9f71-a6ae406f715b_f3e390d2-7289-4642-b51c-84a3fb6964ea.txt",
+          "rows": 46584
+        }
+      ],
+      "total_rows": 46584
+    },
+    "paco_disc_parsed": 46584,
+    "paco_disc_canonical": 46584,
+    "paco_disc_changes": {
+      "new": 46584,
+      "modified": 0,
+      "unchanged": 0,
+      "deleted": 0
+    },
+    "paco_penal_parsed": 3902,
+    "paco_penal_canonical": 3902,
+    "paco_penal_changes": {
+      "new": 3902,
+      "modified": 0,
+      "unchanged": 0,
+      "deleted": 0
+    },
+    "world_bank_meta": {
+      "mode": "api_json (frontend-backed)",
+      "pagination": "simulated",
+      "page_size": 1370,
+      "pages": 1,
+      "total_rows": 1370,
+      "returned_rows": 1370,
+      "elapsed_sec": 1.7592,
+      "api_url": "https://apigwext.worldbank.org/dvsvc/v1.0/json/APPLICATION/ADOBE_EXPRNCE_MGR/FIRM/SANCTIONED_FIRM"
+    },
+    "world_bank_parsed": 1370,
+    "world_bank_canonical": 1370,
+    "world_bank_changes": {
+      "new": 1370,
+      "modified": 0,
+      "unchanged": 0,
+      "deleted": 0
+    }
+  },
+  "errors": [],
+  "stage_times_sec": {
+    "download_ofac_sdn_sec": 10.0487,
+    "parse_ofac_sdn_sec": 2.1624,
+    "normalize_ofac_sec": 0.3411,
+    "load_and_changes_ofac_sec": 0.3281,
+    "download_un_sec": 5.596,
+    "parse_un_sec": 0.0786,
+    "normalize_un_sec": 0.0726,
+    "load_and_changes_un_sec": 0.0545,
+    "download_eu_sec": 33.6687,
+    "parse_eu_sec": 1.1555,
+    "normalize_eu_sec": 0.1886,
+    "load_and_changes_eu_sec": 0.1725,
+    "download_fcpa_sec": 7.5727,
+    "parse_fcpa_sec": 0.0064,
+    "normalize_fcpa_sec": 0.0214,
+    "load_and_changes_fcpa_sec": 0.059,
+    "download_paco_disc_sec": 3.3107,
+    "parse_paco_disc_sec": 0.4728,
+    "normalize_paco_disc_sec": 1.9123,
+    "load_and_changes_paco_disc_sec": 0.5835,
+    "download_paco_penal_sec": 1.1176,
+    "parse_paco_penal_sec": 0.0317,
+    "normalize_paco_penal_sec": 0.2743,
+    "load_and_changes_paco_penal_sec": 0.0992,
+    "world_bank_scrape_sec": 1.7592,
+    "normalize_world_bank_sec": 0.1205,
+    "load_and_changes_world_bank_sec": 0.048
+  },
+  "db_snapshot": {
+    "sanctions_columns": [
+      {
+        "cid": 0,
+        "name": "fuente",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "source_uid",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "id_registro",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "tipo_sujeto",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "nombres",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "apellidos",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 6,
+        "name": "aliases_json",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "fecha_nacimiento",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "nacionalidad_json",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "numero_documento",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "tipo_sancion",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "fecha_sancion",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 12,
+        "name": "fecha_vencimiento",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 13,
+        "name": "activo",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 14,
+        "name": "fecha_ingesta",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 15,
+        "name": "hash_contenido",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 16,
+        "name": "last_seen_run_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 17,
+        "name": "updated_at",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "sanctions_first_5": [
+      {
+        "fuente": "WORLD_BANK",
+        "source_uid": "79bb18de-d0b7-529b-b5e6-bf8fd5efb6db",
+        "id_registro": "4c123cb6-90aa-5b67-9482-00b8d6befb79",
+        "tipo_sujeto": "PERSONA_JURIDICA",
+        "nombres": "LIMITED LIABILITY COMPANY MANUFACTURING AND COMMERCIAL FIRM “ROMA LLC”",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[\"UKRAINE\"]",
+        "numero_documento": null,
+        "tipo_sancion": "PROCUREMENT GUIDELINES, 1.14(A)(II)-(III)",
+        "fecha_sancion": "2015-03-10",
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:49:20+00:00",
+        "hash_contenido": "f88dfc49ff7a38a70c1c107de91c81fd617e3d95e41a6acae0dd45b2ed7f1d3c",
+        "last_seen_run_id": 2,
+        "updated_at": "2026-02-26T20:49:20+00:00"
+      },
+      {
+        "fuente": "WORLD_BANK",
+        "source_uid": "ab9ea269-7f51-56d8-a083-d016e2c3e50c",
+        "id_registro": "5f88afba-0283-5055-b1e9-0836b54d1f26",
+        "tipo_sujeto": "PERSONA_JURIDICA",
+        "nombres": "N.C. SANITORS & SERVICE CORPORATION",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[\"LIBERIA\"]",
+        "numero_documento": null,
+        "tipo_sancion": "PROCUREMENT GUIDELINES, 1.14(A)(I)-(II)",
+        "fecha_sancion": "2014-12-16",
+        "fecha_vencimiento": "2027-12-15",
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:49:20+00:00",
+        "hash_contenido": "54c7f59d7c68d9c942707403386aef82198a7899ce0f7bb0f62d1a7c51ed3c01",
+        "last_seen_run_id": 2,
+        "updated_at": "2026-02-26T20:49:20+00:00"
+      },
+      {
+        "fuente": "WORLD_BANK",
+        "source_uid": "a4376da2-9c8e-517b-942a-239d31d9bf9f",
+        "id_registro": "61960b2f-7598-51f8-8916-bbf6c38176ad",
+        "tipo_sujeto": "PERSONA_NATURAL",
+        "nombres": "MR. LUIS SANCHEZ SANTUR , ALSO MR. LUIS SANCHEZ SANTUR",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[\"PERU\"]",
+        "numero_documento": null,
+        "tipo_sancion": "CONSULTANT GUIDELINES, 1.22(A)(II)",
+        "fecha_sancion": "2015-03-11",
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:49:20+00:00",
+        "hash_contenido": "ac8bf08bd9b6c2e54f25d1e0e5ecb8bd81d9a7244bfb51348a045e7ea89e08eb",
+        "last_seen_run_id": 2,
+        "updated_at": "2026-02-26T20:49:20+00:00"
+      },
+      {
+        "fuente": "WORLD_BANK",
+        "source_uid": "a73d8ecf-2941-5b7c-95f5-2d5f2bac4151",
+        "id_registro": "46e912aa-8a92-5934-9d0d-2fc50ad3ce64",
+        "tipo_sujeto": "PERSONA_JURIDICA",
+        "nombres": "PROJECT CONSTRUCTION S.A.C.",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[\"PERU\"]",
+        "numero_documento": null,
+        "tipo_sancion": "PROCUREMENT GUIDELINES, 1.14(A)(II)",
+        "fecha_sancion": "2015-06-23",
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:49:20+00:00",
+        "hash_contenido": "d6626d43e4aa4b6350d907f106800cb7747eb0629a36ca5d3b592661bbafe9ba",
+        "last_seen_run_id": 2,
+        "updated_at": "2026-02-26T20:49:20+00:00"
+      },
+      {
+        "fuente": "WORLD_BANK",
+        "source_uid": "06cba207-eeeb-5a8a-8843-16fcb838a1a9",
+        "id_registro": "76dffddf-69c7-5dd2-b162-dc8464d4289e",
+        "tipo_sujeto": "PERSONA_NATURAL",
+        "nombres": "ANGEL ZAMBRANO NAVARRO",
+        "apellidos": null,
+        "aliases_json": "[]",
+        "fecha_nacimiento": null,
+        "nacionalidad_json": "[\"PERU\"]",
+        "numero_documento": null,
+        "tipo_sancion": "PROCUREMENT GUIDELINES, 1.14(A)(II)",
+        "fecha_sancion": "2015-04-14",
+        "fecha_vencimiento": null,
+        "activo": 1,
+        "fecha_ingesta": "2026-02-26T20:49:20+00:00",
+        "hash_contenido": "82b65f9aeaddd663d3dabc9f6b0a3dc55daff8686fc3927b8450002c98177db3",
+        "last_seen_run_id": 2,
+        "updated_at": "2026-02-26T20:49:20+00:00"
+      }
+    ]
+  }
+}
